@@ -1,0 +1,14 @@
+{
+  "version": "1.5.51",
+  "bundleUrl": "https://github.com/Haruki070909/harune/releases/download/v1.5.51/harune-ota-1.5.51.zip",
+  "sha256": "7f3a1099a00def6c9d31211b5ac97ed3636e0c8d757c903927b737b7a49c08ed",
+  "releaseNotes": [
+    "Tự động khóa Spatial 3D & Room Reverb + thêm bộ lọc Formant Notch (-9dB dải 2.2-3.8kHz) khi bật Karaoke Offline",
+    "Nối trực tiếp nút Karaoke AI & Studio Luyện Hát sang chế độ tự tìm/tách Beat Instrumental sạch 100% (tự mute giọng gốc, đồng bộ từng mili-giây kèm thanh Giọng mồi 0%-100%)",
+    "Hiển thị rõ trạng thái Đang tìm / tách Beat sạch, Beat Instrumental sạch 100% hoặc Chế độ giảm lời nhanh (Offline) ngay trên sân khấu Karaoke"
+  ],
+  "minNativeVersion": "1.5.44",
+  "sizeBytes": 2180490,
+  "fileCount": 55,
+  "builtAt": "2026-12-05T12:47:51.785Z"
+}

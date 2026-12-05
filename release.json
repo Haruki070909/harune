@@ -1,0 +1,20 @@
+{
+  "version": "1.5.51",
+  "min_supported_version": "1.5.24",
+  "released_at": "2026-12-05",
+  "channel": "stable",
+  "title": "Harune v1.5.51 — Clean Beat Karaoke & Vocal Formant Notch",
+  "notes": [
+    "Tự động khóa Spatial 3D & Room Reverb + thêm bộ lọc Formant Notch (-9dB dải 2.2-3.8kHz) khi bật Karaoke Offline",
+    "Nối trực tiếp nút Karaoke AI & Studio Luyện Hát sang chế độ tự tìm/tách Beat Instrumental sạch 100% (tự mute giọng gốc, đồng bộ từng mili-giây kèm thanh Giọng mồi 0%-100%)",
+    "Hiển thị rõ trạng thái Đang tìm / tách Beat sạch, Beat Instrumental sạch 100% hoặc Chế độ giảm lời nhanh (Offline) ngay trên sân khấu Karaoke"
+  ],
+  "downloads": {
+    "windows_installer": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/windows/Harune-Setup-1.5.51.exe",
+    "windows_portable": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/portable/Harune-Portable-1.5.51.exe",
+    "mac_dmg": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/mac/Harune-macOS-1.5.51-arm64.dmg",
+    "ios_ipa": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/ios/Harune-iOS-1.5.51.ipa",
+    "android_apk": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/android/Harune-Android-1.5.51.apk",
+    "web_app": "https://haruki070909.github.io/harune/"
+  }
+}
