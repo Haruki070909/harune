@@ -1,0 +1,20 @@
+{
+  "version": "1.5.57",
+  "min_supported_version": "1.5.24",
+  "released_at": "2026-12-26",
+  "channel": "stable",
+  "title": "Harune v1.5.57",
+  "notes": [
+    "Tìm kiếm siêu tốc Progressive (hiện kết quả đầu trong ~200-350ms, chống nhảy vị trí Anti-Layout Shift)",
+    "Pre-resolve ngầm ngay sau khi dán link giúp bấm Nghe thử phát tức thì 0ms",
+    "Cache tìm kiếm 7 phút, cache link 10 phút, Debounce 300ms & AbortController hủy request cũ"
+  ],
+  "downloads": {
+    "windows_installer": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/windows/Harune-Setup-1.5.57.exe",
+    "windows_portable": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/portable/Harune-Portable-1.5.57.exe",
+    "mac_dmg": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/mac/Harune-macOS-1.5.57-arm64.dmg",
+    "ios_ipa": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/ios/Harune-iOS-1.5.57.ipa",
+    "android_apk": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/android/Harune-Android-1.5.57.apk",
+    "web_app": "https://haruki070909.github.io/harune/"
+  }
+}

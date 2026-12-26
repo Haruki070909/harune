@@ -1,0 +1,14 @@
+{
+  "version": "1.5.57",
+  "bundleUrl": "https://github.com/Haruki070909/harune/releases/download/v1.5.57/harune-ota-1.5.57.zip",
+  "sha256": "715c38ff8305aedbbff38a069804392fca641f659368c7ad5b76912a11d35aa6",
+  "releaseNotes": [
+    "Tìm kiếm siêu tốc Progressive (hiện kết quả đầu trong ~200-350ms, chống nhảy vị trí Anti-Layout Shift)",
+    "Pre-resolve ngầm ngay sau khi dán link giúp bấm Nghe thử phát tức thì 0ms",
+    "Cache tìm kiếm 7 phút, cache link 10 phút, Debounce 300ms & AbortController hủy request cũ"
+  ],
+  "minNativeVersion": "1.5.44",
+  "sizeBytes": 2210816,
+  "fileCount": 57,
+  "builtAt": "2026-12-26T12:22:58.662Z"
+}
