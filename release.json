@@ -1,0 +1,21 @@
+{
+  "version": "1.5.63",
+  "min_supported_version": "1.5.24",
+  "released_at": "2026-12-29",
+  "channel": "stable",
+  "title": "Harune v1.5.63",
+  "notes": [
+    "Nang cap giao dien Web & Desktop: mo rong khung hien thi full-bleed va can thang truc Player Dock",
+    "Anh bia that 100% cho Daylist & Daily Mix, Hero Banner gon sac net co nen ambient, Quick Picks song dong",
+    "Lap day Sidebar trai voi loi tat Bai hat da thich, Tao playlist nhanh va Nghe gan day",
+    "Bo sung ban dich du 7 ngon ngu (EN/JA/KO/ZH/ES/FR/TH) cho Sidebar, Audio Tools, FullScreen, Jam, VIP va Link Import"
+  ],
+  "downloads": {
+    "windows_installer": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/windows/Harune-Setup-1.5.63.exe",
+    "windows_portable": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/portable/Harune-Portable-1.5.63.exe",
+    "mac_dmg": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/mac/Harune-macOS-1.5.63-arm64.dmg",
+    "ios_ipa": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/ios/Harune-iOS-1.5.63.ipa",
+    "android_apk": "https://harune-edge-api.spkgm321.workers.dev/api/v1/releases/download/android/Harune-Android-1.5.63.apk",
+    "web_app": "https://haruki070909.github.io/harune/"
+  }
+}

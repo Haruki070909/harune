@@ -1,0 +1,15 @@
+{
+  "version": "1.5.63",
+  "bundleUrl": "https://github.com/Haruki070909/harune/releases/download/v1.5.63/harune-ota-1.5.63.zip",
+  "sha256": "ff6b20699caed952d82afe30166306d8c2fd8233c94e32ecae4ada8e8ec20808",
+  "releaseNotes": [
+    "Nang cap giao dien Web & Desktop: mo rong khung hien thi full-bleed va can thang truc Player Dock",
+    "Anh bia that 100% cho Daylist & Daily Mix, Hero Banner gon sac net co nen ambient, Quick Picks song dong",
+    "Lap day Sidebar trai voi loi tat Bai hat da thich, Tao playlist nhanh va Nghe gan day",
+    "Bo sung ban dich du 7 ngon ngu (EN/JA/KO/ZH/ES/FR/TH) cho Sidebar, Audio Tools, FullScreen, Jam, VIP va Link Import"
+  ],
+  "minNativeVersion": "1.5.44",
+  "sizeBytes": 2250694,
+  "fileCount": 64,
+  "builtAt": "2026-12-29T18:02:03.442Z"
+}
